@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editkaro.in - Creative Video Editing & Social Media Marketing Agency</title>
+    <meta name="description" content="Professional video editing services including short-form videos, long-form content, gaming videos, football edits, eCommerce ads, documentaries, color grading, and anime videos.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Editkaro<span>.in</span></h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="text-gradient">Creative</span> Video Editing
+                    <span class="text-gradient">Agency</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Transforming ideas into captivating visual stories. From short-form content to cinematic masterpieces, 
+                    we bring your vision to life with professional editing and creative excellence.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#portfolio" class="btn btn-primary">View Our Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get Started</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-elements">
+                    <div class="floating-icon"><i class="fas fa-video"></i></div>
+                    <div class="floating-icon"><i class="fas fa-palette"></i></div>
+                    <div class="floating-icon"><i class="fas fa-camera"></i></div>
+                    <div class="floating-icon"><i class="fas fa-play"></i></div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Services</h2>
+                <p>Comprehensive video editing solutions for every need</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" data-aos="fade-up">
+                    <div class="service-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Short-form Videos</h3>
+                    <p>Perfect for social media platforms like TikTok, Instagram Reels, and YouTube Shorts</p>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon">
+                        <i class="fas fa-film"></i>
+                    </div>
+                    <h3>Long-form Videos</h3>
+                    <p>Comprehensive editing for documentaries, corporate videos, and feature content</p>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <h3>Gaming Videos</h3>
+                    <p>Dynamic editing for gameplay highlights, montages, and gaming content</p>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-icon">
+                        <i class="fas fa-futbol"></i>
+                    </div>
+                    <h3>Football Edits</h3>
+                    <p>Sports highlights, player compilations, and match summaries</p>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="service-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <h3>eCommerce Ads</h3>
+                    <p>Compelling product videos that drive sales and engagement</p>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="service-icon">
+                        <i class="fas fa-camera-retro"></i>
+                    </div>
+                    <h3>Documentary Style</h3>
+                    <p>Cinematic storytelling with professional narrative structure</p>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="600">
+                    <div class="service-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Color Grading</h3>
+                    <p>Professional color correction and cinematic color grading</p>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="700">
+                    <div class="service-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>Anime Videos</h3>
+                    <p>Creative editing for anime content, AMVs, and animated sequences</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Portfolio</h2>
+                <p>Explore our diverse collection of creative video projects</p>
+            </div>
+            
+            <!-- Portfolio Filters -->
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="short-form">Short-form</button>
+                <button class="filter-btn" data-filter="long-form">Long-form</button>
+                <button class="filter-btn" data-filter="gaming">Gaming</button>
+                <button class="filter-btn" data-filter="football">Football</button>
+                <button class="filter-btn" data-filter="ecommerce">eCommerce</button>
+                <button class="filter-btn" data-filter="documentary">Documentary</button>
+                <button class="filter-btn" data-filter="color-grading">Color Grading</button>
+                <button class="filter-btn" data-filter="anime">Anime</button>
+            </div>
+
+            <!-- Portfolio Grid -->
+            <div class="portfolio-grid">
+                <!-- Short-form Videos -->
+                <div class="portfolio-item" data-category="short-form" data-aos="fade-up">
+                    <div class="portfolio-content">
+                        <div class="portfolio-image">
+                            <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=400&h=300&fit=crop" alt="Short-form Video">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-info">
+                                    <h3>Social Media Reel</h3>
+                                    <p>Instagram Reel for Fashion Brand</p>
+                                    <button class="play-btn" data-video="video1">
+                                        <i class="fas fa-play"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Long-form Videos -->
+                <div class="portfolio-item" data-category="long-form" data-aos="fade-up">
+                    <div class="portfolio-content">
+                        <div class="portfolio-image">
+                            <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=400&h=300&fit=crop" alt="Long-form Video">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-info">
+                                    <h3>Corporate Documentary</h3>
+                                    <p>Company Story & Vision</p>
+                                    <button class="play-btn" data-video="video2">
+                                        <i class="fas fa-play"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gaming Videos -->
+                <div class="portfolio-item" data-category="gaming" data-aos="fade-up">
+                    <div class="portfolio-content">
+                        <div class="portfolio-image">
+                            <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=400&h=300&fit=crop" alt="Gaming Video">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-info">
+                                    <h3>Gaming Montage</h3>
+                                    <p>FPS Game Highlights</p>
+                                    <button class="play-btn" data-video="video3">
+                                        <i class="fas fa-play"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Football Edits -->
+                <div class="portfolio-item" data-category="football" data-aos="fade-up">
+                    <div class="portfolio-content">
+                        <div class="portfolio-image">
+                            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&h=300&fit=crop" alt="Football Edit">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-info">
+                                    <h3>Football Highlights</h3>
+                                    <p>Season Best Moments</p>
+                                    <button class="play-btn" data-video="video4">
+                                        <i class="fas fa-play"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- eCommerce Ads -->
+                <div class="portfolio-item" data-category="ecommerce" data-aos="fade-up">
+                    <div class="portfolio-content">
+                        <div class="portfolio-image">
+                            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=400&h=300&fit=crop" alt="eCommerce Ad">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-info">
+                                    <h3>Product Showcase</h3>
+                                    <p>Electronics Brand Ad</p>
+                                    <button class="play-btn" data-video="video5">
+                                        <i class="fas fa-play"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Documentary Style -->
+                <div class="portfolio-item" data-category="documentary" data-aos="fade-up">
+                    <div class="portfolio-content">
+                        <div class="portfolio-image">
+                            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=300&fit=crop" alt="Documentary">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-info">
+                                    <h3>Nature Documentary</h3>
+                                    <p>Wildlife Conservation</p>
+                                    <button class="play-btn" data-video="video6">
+                                        <i class="fas fa-play"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Color Grading -->
+                <div class="portfolio-item" data-category="color-grading" data-aos="fade-up">
+                    <div class="portfolio-content">
+                        <div class="portfolio-image">
+                            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=400&h=300&fit=crop" alt="Color Grading">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-info">
+                                    <h3>Cinematic Grading</h3>
+                                    <p>Hollywood Style Look</p>
+                                    <button class="play-btn" data-video="video7">
+                                        <i class="fas fa-play"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Anime Videos -->
+                <div class="portfolio-item" data-category="anime" data-aos="fade-up">
+                    <div class="portfolio-content">
+                        <div class="portfolio-image">
+                            <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400&h=300&fit=crop" alt="Anime Video">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-info">
+                                    <h3>Anime AMV</h3>
+                                    <p>Action Sequence Edit</p>
+                                    <button class="play-btn" data-video="video8">
+                                        <i class="fas fa-play"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Get In Touch</h2>
+                <p>Ready to bring your vision to life? Let's create something amazing together</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h3>Email</h3>
+                            <p>hello@editkaro.in</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h3>Phone</h3>
+                            <p>+91 98765 43210</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h3>Location</h3>
+                            <p>Mumbai, Maharashtra, India</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" name="subject" placeholder="Project Type" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="Tell us about your project" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Editkaro<span>.in</span></h3>
+                    <p>Creative video editing and social media marketing solutions that transform your ideas into captivating visual stories.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Video Editing</a></li>
+                        <li><a href="#services">Social Media Marketing</a></li>
+                        <li><a href="#services">Color Grading</a></li>
+                        <li><a href="#services">Content Creation</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#portfolio">Portfolio</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#services">Services</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Editkaro.in. All rights reserved. | Designed with ❤️ for creative excellence</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Video Lightbox Modal -->
+    <div id="videoModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="video-container">
+                <video id="modalVideo" controls>
+                    <source src="" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        </div>
+    </div>
+
+    <!-- Loading Animation -->
+    <div class="loading-screen">
+        <div class="loader">
+            <div class="loader-circle"></div>
+            <div class="loader-text">Editkaro.in</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
